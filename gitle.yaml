@@ -1,0 +1,7 @@
+version: '1'
+project:
+  name: vaccinazioni
+  repo: webcuser/vaccinazioni
+  provider: github
+tasks: []
+spec_hash: a07800a69549cee0

@@ -1,0 +1,14 @@
+# gitle
+.gitle/
+
+# dependencies & builds
+node_modules/
+target/
+dist/
+__pycache__/
+.venv/
+
+# secrets
+.env
+.env.*
+!.env.example
